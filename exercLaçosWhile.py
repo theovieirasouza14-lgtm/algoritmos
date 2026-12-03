@@ -11,3 +11,6 @@ while True:     #While true cria um laço infinitamente ate voce mandar parar!
         break
     else:
         print("\nImpar, tente novamente sair do sistema.")
+        
+        
+# While normal é quando nós determinamos quando que o laço deve continuar        
